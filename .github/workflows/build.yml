@@ -41,4 +41,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: my-first-app-apk
-          pat
+          path: bin/*.apk
+          if-no-files-found: error
